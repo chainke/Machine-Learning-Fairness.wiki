@@ -8,3 +8,21 @@ Code und Scikit vom LVQ:
 https://techfak.uni-bielefeld.de/~bpaassen/glvq.zip
 
 https://github.com/MrNuggelz/sklearn-glvq
+
+Liste aus der Mail
+1. https://arxiv.org/abs/1104.3913
+2. https://arxiv.org/abs/1709.02012
+3. https://papers.nips.cc/paper/1113-generalized-learning-vector-quantization.pdf
+4. https://doi.org/10.1162/089976603321891819
+5. https://techfak.uni-bielefeld.de/~bpaassen/glvq.zip
+6. https://github.com/MrNuggelz/sklearn-glvq
+7. http://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+8. http://www.cs.columbia.edu/~kathy/cs4701/documents/jason_svm_tutorial.pdf
+9. https://en.wikipedia.org/wiki/Platt_scaling
+10. http://scikit-learn.org/stable/modules/svm.html
+11. http://proceedings.mlr.press/v81/
+12. http://www.cs.rug.nl/~biehl/Preprints/gmlvq.pdf
+13. https://doi.org/10.1162/neco.2009.10-08-892
+
+Weiterer Link
+https://www.csie.ntu.edu.tw/~cjlin/libsvm/
