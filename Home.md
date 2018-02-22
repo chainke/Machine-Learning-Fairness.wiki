@@ -5,3 +5,7 @@ Welcome to the Mashine-Learning-Fairness wiki!
 [[Protolle]]
 
 [[Linksammlung]]
+
+## Zusammenfassungen
+
+[[Generalized Learning Vector Quantization]]
