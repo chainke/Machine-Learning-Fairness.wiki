@@ -9,3 +9,5 @@ Welcome to the Mashine-Learning-Fairness wiki!
 ## Zusammenfassungen
 
 [[Generalized Learning Vector Quantization]]
+
+[[On Fairness and Calibration]]
