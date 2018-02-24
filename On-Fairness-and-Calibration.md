@@ -14,9 +14,6 @@
   - Fairness between two groups: calibration condition holds
     simultaneously for the set within each of these groups as well
 
-  - Follows Equalized Odds framework but extends it with probabilistic
-    classifiers
-
   - Build two classifiers for the selected protected groups and compare
     them
 
@@ -33,13 +30,12 @@
   - Build cost function f_t thats a linear combination of the classifiers false- positvies and negatives rate
     with arbitrary dependence on the group’s base rate µ
 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Example for implementation of realxed equalized odds for logistic regression
+
+  - Examples for real world applications. Very unsettling.
+
 # Tasks and Ideas
 
   - Check if dependency between calibration and equal odds can be found (advanced)
   - Implementation of relaxed Equalized odds for LVQ
+
