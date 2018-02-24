@@ -21,7 +21,7 @@ Liste aus der Mail
 9. https://en.wikipedia.org/wiki/Platt_scaling (Caro)
 10. http://scikit-learn.org/stable/modules/svm.html (Caro)
 11. http://proceedings.mlr.press/v81/
-12. http://www.cs.rug.nl/~biehl/Preprints/gmlvq.pdf
+12. http://www.cs.rug.nl/~biehl/Preprints/gmlvq.pdf (Astrid)
 13. https://doi.org/10.1162/neco.2009.10-08-892
 
 Weiterer Link
