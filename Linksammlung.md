@@ -16,7 +16,7 @@ Liste aus der Mail
 4. https://doi.org/10.1162/089976603321891819
 5. https://techfak.uni-bielefeld.de/~bpaassen/glvq.zip
 6. https://github.com/MrNuggelz/sklearn-glvq
-7. http://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+7. http://scikit-learn.org/stable/modules/linear_model.html#logistic-regression (Astrid)
 8. http://www.cs.columbia.edu/~kathy/cs4701/documents/jason_svm_tutorial.pdf
 9. https://en.wikipedia.org/wiki/Platt_scaling (Caro)
 10. http://scikit-learn.org/stable/modules/svm.html (Caro)
