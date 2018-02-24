@@ -13,3 +13,5 @@ Welcome to the Mashine-Learning-Fairness wiki!
 [[On Fairness and Calibration]]
 
 [[Logistic Regression Classifier]]
+
+[[Adaptive relevance matrices in LVQ]]
