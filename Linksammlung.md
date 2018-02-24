@@ -10,7 +10,7 @@ https://techfak.uni-bielefeld.de/~bpaassen/glvq.zip
 https://github.com/MrNuggelz/sklearn-glvq
 
 Liste aus der Mail
-1. https://arxiv.org/abs/1104.3913
+1. https://arxiv.org/abs/1104.3913 (Matthias)
 2. https://arxiv.org/abs/1709.02012 (Astrid)
 3. https://papers.nips.cc/paper/1113-generalized-learning-vector-quantization.pdf (Astrid)
 4. https://doi.org/10.1162/089976603321891819
