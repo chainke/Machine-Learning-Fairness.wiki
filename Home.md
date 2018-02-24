@@ -11,3 +11,5 @@ Welcome to the Mashine-Learning-Fairness wiki!
 [[Generalized Learning Vector Quantization]]
 
 [[On Fairness and Calibration]]
+
+[[Logistic Regression Classifier]]
