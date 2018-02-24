@@ -20,7 +20,10 @@ Liste aus der Mail
 8. http://www.cs.columbia.edu/~kathy/cs4701/documents/jason_svm_tutorial.pdf
 9. https://en.wikipedia.org/wiki/Platt_scaling (Caro)
 10. http://scikit-learn.org/stable/modules/svm.html (Caro)
+
+Das ist ne komplette Konferenz mit Papern, hier kann man sich austoben!
 11. http://proceedings.mlr.press/v81/
+
 12. http://www.cs.rug.nl/~biehl/Preprints/gmlvq.pdf (Astrid)
 13. https://doi.org/10.1162/neco.2009.10-08-892
 
