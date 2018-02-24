@@ -22,6 +22,7 @@ Liste aus der Mail
 10. http://scikit-learn.org/stable/modules/svm.html (Caro)
 
 Das ist ne komplette Konferenz mit Papern, hier kann man sich austoben!
+
 11. http://proceedings.mlr.press/v81/
 
 12. http://www.cs.rug.nl/~biehl/Preprints/gmlvq.pdf (Astrid)
