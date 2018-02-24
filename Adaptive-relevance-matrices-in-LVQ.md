@@ -9,9 +9,12 @@
 
 - Apprach allows to choose a metric, the measures of the initial papers could be brought in.
 
-- to define a valid metric, symmetry and positive definiteness of a matrix hasto be enforced
+- To define a valid metric, symmetry and positive definiteness of a matrix has to be enforced.
 
 - Ähnlicher Ansatz wie in Geometrie Verarbeitung mit der ersten Fundamentalform für Metrik
+
+- Experiment with artifical data and comparisons to other LVQ results.
+
 
 # Tasks and Ideas
 
