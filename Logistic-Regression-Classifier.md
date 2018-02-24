@@ -1,0 +1,1 @@
+[Link zur Zusammenfassung](http://scikit-learn.org/stable/modules/linear_model.html#logistic-regression)
