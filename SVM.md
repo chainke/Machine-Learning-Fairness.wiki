@@ -1,6 +1,6 @@
 # What is it
 * method for supervised classification, regression or outlier detection
-* devides the classes by a gab as wide as possible
+* devides the classes by a gab as wide as possible (https://en.wikipedia.org/wiki/Support_vector_machine)
 * linear and non-linear with kernel trick
 
 pros:
