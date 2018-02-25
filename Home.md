@@ -15,3 +15,7 @@ Welcome to the Mashine-Learning-Fairness wiki!
 [[Logistic Regression Classifier]]
 
 [[Adaptive relevance matrices in LVQ]]
+
+[[Platt scaling]]
+
+[[SMV]]
