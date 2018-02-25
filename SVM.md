@@ -1,5 +1,7 @@
 # What is it
-meethod for supervised classification, regression or outlier detection
+* method for supervised classification, regression or outlier detection
+* devides the classes by a gab as wide as possible
+* linear and non-linear with kernel trick
 
 pros:
 * effective in high dimensional space
@@ -9,5 +11,4 @@ cons:
 * SVMs do not directly provice probability (maybe use Platt scaling for this?)
 
 Scikit has overview of support vector machine functions:
-
 http://scikit-learn.org/stable/modules/svm.html
