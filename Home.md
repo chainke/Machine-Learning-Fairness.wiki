@@ -18,4 +18,4 @@ Welcome to the Mashine-Learning-Fairness wiki!
 
 [[Platt scaling]]
 
-[[SMV]]
+[[SVM]]
