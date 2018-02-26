@@ -19,3 +19,5 @@ Welcome to the Mashine-Learning-Fairness wiki!
 [[Platt scaling]]
 
 [[SVM]]
+
+[[Fairness Through Awareness]]
