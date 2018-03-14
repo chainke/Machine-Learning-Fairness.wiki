@@ -26,3 +26,8 @@ Liste aus der Mail
 
 Weiterer Link
 https://www.csie.ntu.edu.tw/~cjlin/libsvm/
+
+https://www.cs.waikato.ac.nz/~mhall/thesis.pdf 
+
+Addresses the problem of feature selection for machine learning through a
+correlation based approach. Maybe interesting as preprocessing method.
