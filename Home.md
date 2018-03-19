@@ -2,7 +2,7 @@ Welcome to the Mashine-Learning-Fairness wiki!
 
 ## Formales
 
-[[Protolle]]
+[[Protokolle]]
 
 [[Linksammlung]]
 
