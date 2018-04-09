@@ -3,7 +3,7 @@ Protokollant:
 ## Topics
 * 
 
-## Aufgaben bis heute:
+## Aufgaben bis heute (aus dem letzten Protokoll):
 **Matthias:**
 * 
 
