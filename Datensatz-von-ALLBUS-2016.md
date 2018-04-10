@@ -17,4 +17,18 @@ Datensatz beinhaltet 3490 Daten mit 793 Variablen der Kategorien:
 1. Ergänzungen und abgeleitete Variablen
 
 
-Liste aller Variablen befindet sich im Repository im Ordner data.
+Liste aller Variablen befindet sich im Repository unter data/ZA5250_variable-list.txt
+
+Variablen für mögliche, diskriminierende Daten:
+
+* 44 Geschlecht
+* 62 Bundesland aus der Jugend
+* 65 Seit wann in Deutschland
+* ab 77 Wie viel Kontakt zu deutschen
+* ab 254 Schulabschluss
+* 281 Befristetes Arbeitsverhältnis (vielleicht brauchbar für "hat unbefristeten Vertrag bekommen" vs "hat keinen unbefristeten Vertrag)
+* ab 286Fragen zur Arbeitslosikgeit
+* 413 Einkommen 
+* ab 607 nochmal Fragen zum Beruf, wie zu frieden, welche Vorstellungen etc
+* ab 644 Fragen zur Arbeitslosigkeit
+* 681 Gesundheitszustand
