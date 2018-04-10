@@ -1,6 +1,7 @@
 Quelle: https://dbk.gesis.org/DBKSearch/SDESC2.asp?no=5250&tab=3&db=D&dab=0
 
 Datensatz beinhaltet 3490 Daten mit 793 Variablen der Kategorien:
+-----------------------------------------------------------------
 1. Familie und Geschlechterrollen
 1. Akzeptanz von Immigration und Einstellungen gegenüber ethnischen und religiösen Minderheiten in Deutschland
 1. Transnationalismus
@@ -20,7 +21,7 @@ Datensatz beinhaltet 3490 Daten mit 793 Variablen der Kategorien:
 Liste aller Variablen befindet sich im Repository unter data/ZA5250_variable-list.txt
 
 Variablen für mögliche, diskriminierende Daten:
-
+------------------------------------------------
 * 44 Geschlecht
 * 62 Bundesland aus der Jugend
 * 65 Seit wann in Deutschland
