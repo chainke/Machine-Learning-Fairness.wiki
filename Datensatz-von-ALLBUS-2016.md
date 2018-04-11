@@ -18,7 +18,7 @@ Datensatz beinhaltet 3490 Daten mit 793 Variablen der Kategorien:
 1. Ergänzungen und abgeleitete Variablen
 
 
-Liste aller Variablen befindet sich im Repository unter data/ZA5250_variable-list.txt
+Liste aller Variablen befindet sich im Repository unter data/allbus/ZA5250_variable-list.txt
 
 Variablen für mögliche, diskriminierende Daten:
 ------------------------------------------------
