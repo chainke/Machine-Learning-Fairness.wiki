@@ -6,6 +6,8 @@ Welcome to the Mashine-Learning-Fairness wiki!
 
 [[Linksammlung]]
 
+[[Daten]]
+
 ## Zusammenfassungen
 
 [[Generalized Learning Vector Quantization]]
