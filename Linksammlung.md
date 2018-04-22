@@ -2,6 +2,8 @@ Code vom Paper "Measuring discrimination in algorithmic decision making - Indre 
 
 https://github.com/zliobaite/paper-fairml-survey
 
+Link zum Overleaf Dokument für unser Protokoll
+https://www.overleaf.com/15714771kbpvxcyqnqzt#/59762344/
 
 Code und Scikit vom LVQ:
 
